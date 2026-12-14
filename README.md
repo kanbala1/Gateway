@@ -2,7 +2,7 @@
 
 代理网关：让电脑借用手机（安卓设备）的网络出口上网。
 
-![代理网关界面截图](gateway-screenshot.png)
+![代理网关界面截图（IP 和端口已打码）](gateway-screenshot-connected.png)
 
 安卓手机开启代理后，电脑就能借用它的网络出口上网，支持无线调试、USB 调试和局域网直连，适用于 Windows 10 / 11。
 
